@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+    --font-space: 'Space Grotesk', sans-serif;
+    --color-primary: #B9FF66;
+    --color-custom-gray: #F3F3F3;
+}
